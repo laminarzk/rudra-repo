@@ -1,0 +1,14 @@
+{
+ "bytes": 3604480,
+ "commit_sha": "5441e11495457b3fd1d895ce18a0e0dd85f163c8",
+ "edges": 674,
+ "indexer": "codebase-memory-mcp",
+ "indexer_version": "0.12.1",
+ "mode": "full",
+ "nodes": 531,
+ "parts": [
+  "graph.db.gz"
+ ],
+ "schema": "warp.graph.v1",
+ "sha256": "b3f1e1a60bae7fbab8e6f24dc7549a17d9c2305d4260768562f91be9e0af2832"
+}
